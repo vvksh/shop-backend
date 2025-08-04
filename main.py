@@ -33,6 +33,7 @@ app.include_router(customers.router)
 app.include_router(campaigns.router)
 app.include_router(orders.router)
 app.include_router(analytics.router)
+app.include_router(enhanced_analytics.router)
 
 @app.get("/")
 def read_root():
